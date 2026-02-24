@@ -1,22 +1,23 @@
-python
 def f(a, b, c):
  r = (a + b + c) / 3
  return r
 def check(x):
- if x >= 5:
-  print("aprobado")
- return True
-else:
-print("suspendido")
-return False
+    if x >= 5:
+        print("aprobado")
+        return True
+    else:
+        print("suspendido")
+        return False
+
 def f2(a, b, c):
- r = (a + b + c) / 3
- if r >= 5:
-  print("aprobado")
- return True
-else:
-print("suspendido")
-return False
+    r = (a + b + c) / 3
+    if r >= 5:
+        print("aprobado")
+        return True
+    else:
+        print("suspendido")
+        return False
+
 def mostrar(nombre, a, b, c):
  print("Alumno: " + nombre)
  print("Nota 1: " + str(a))
